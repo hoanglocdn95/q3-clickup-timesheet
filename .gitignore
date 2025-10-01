@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local env / credentials (nếu test local)
+.env
+*.json
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
